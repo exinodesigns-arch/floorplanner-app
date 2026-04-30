@@ -1,0 +1,13 @@
+{
+  "name": "flowforge-ai-video",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "build": "npm run -w apps/backend build && npm run -w apps/frontend build",
+    "dev": "concurrently \"npm run -w apps/backend dev\" \"npm run -w apps/frontend dev\"",
+    "lint": "npm run -w apps/backend lint && npm run -w apps/frontend lint"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
